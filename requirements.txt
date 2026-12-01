@@ -1,0 +1,9 @@
+# Зависимости Discord-бота (любой OpenAI-совместимый API).
+# Установка: python -m pip install -r requirements.txt
+
+discord.py>=2.3
+openai>=1.30
+
+# Значок в системном трее.
+pystray>=0.19
+pillow>=10.0

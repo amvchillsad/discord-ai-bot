@@ -1,0 +1,27 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Артефакты сборки
+build/
+dist/
+*.pkg
+*.toc
+
+# Локальные файлы, которые не должны попасть в репозиторий
+config.json
+config.json.tmp
+context/
+*.log
+
+# Редакторы и ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
