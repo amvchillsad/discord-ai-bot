@@ -15,7 +15,21 @@ import os
 import re
 import sys
 import time
-from ctypes import wintypes
+
+try:
+    from ctypes import wintypes
+
+except (ImportError, ValueError):
+    # На Linux и Termux ctypes.wintypes не импортируется:
+    # ValueError: _type_ 'v' not supported (CPython issue 16396).
+    # DPAPI там всё равно выключен, но DATA_BLOB объявляется всегда.
+    class _WinTypes:
+        DWORD = ctypes.c_ulong
+        BOOL = ctypes.c_long
+        LPCWSTR = ctypes.c_wchar_p
+        LPWSTR = ctypes.c_wchar_p
+
+    wintypes = _WinTypes
 
 
 APP_DIR_NAME = "discord_ai_bot"

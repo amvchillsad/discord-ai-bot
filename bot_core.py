@@ -9,6 +9,7 @@ import discord
 from openai import AsyncOpenAI, BadRequestError
 
 # Настройки и хранилище истории диалогов.
+import bot_config
 import bot_text
 from bot_text import Translator
 
