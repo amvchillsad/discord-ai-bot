@@ -9,7 +9,7 @@
 | Система | Путь |
 |---|---|
 | Windows | `%APPDATA%\discord_ai_bot\config.json` |
-| Linux, macOS | `~/.config/discord_ai_bot\config.json` |
+| Linux, macOS | `~/.config/discord_ai_bot/config.json` |
 
 Файл создаётся при первом запуске графического приложения или при первом
 сохранении настроек. Рядом лежит папка `context/` - история диалогов
