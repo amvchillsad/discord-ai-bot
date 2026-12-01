@@ -9,7 +9,7 @@ Settings are stored in a single JSON file:
 | System | Path |
 |---|---|
 | Windows | `%APPDATA%\discord_ai_bot\config.json` |
-| Linux, macOS | `~/.config/discord_ai_bot\config.json` |
+| Linux, macOS | `~/.config/discord_ai_bot/config.json` |
 
 The file is created on the first launch of the GUI or on the first settings
 save. The `context/` folder sits next to it - that is the conversation history
