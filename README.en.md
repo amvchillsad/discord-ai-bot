@@ -1,13 +1,13 @@
 # Discord AI bot
 
-[Русская версия](README.md)
+**English** | [Русский](README.md)
 
 Discord bot: replies to mentions through any OpenAI-compatible API, understands
 images, remembers the conversation and stays within a configured hourly token
 budget. Ships with a tkinter window and a tray icon, plus a headless console
 mode for servers.
 
-Current version: 1.1.0.
+Current version: 1.1.0
 
 ## Features
 
